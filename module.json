@@ -1,7 +1,7 @@
 {
   "id": "remnant-scenes",
   "title": "Remnant Scenes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "manifest": "https://github.com/caterplease/remnant-scenes/releases/download/Latest/module.json",
   "download": "https://github.com/caterplease/remnant-scenes/releases/download/Latest/remnant-scenes.zip",
   "compatibility": {
